@@ -11,7 +11,7 @@
 
 <p align="center">
   <a href="https://whatsapp.com/channel/0029VbCfnh30AgW5Ygh1ZZ37"><img src="https://img.shields.io/badge/WhatsApp-8B0000?style=for-the-badge&logo=whatsapp&logoColor=white" alt="WhatsApp"/></a>
-  <a href="https://www.instagram.com/3rab_top_devs"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
+  <a href="https://www.instagram.com/xypher.amv"><img src="https://img.shields.io/badge/Instagram-000000?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram"/></a>
   <a href="https://www.youtube.com/@3rab_top_devs"><img src="https://img.shields.io/badge/YouTube-8B0000?style=for-the-badge&logo=youtube&logoColor=white" alt="YouTube"/></a>
   <a href="https://github.com/mzml-gg"><img src="https://img.shields.io/badge/GitHub-000000?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/></a>
 </p>
