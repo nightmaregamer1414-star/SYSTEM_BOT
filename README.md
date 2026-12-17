@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <strong>🩸 KANAKI MD 🖤 | BY ZIAD × MONTE 3RAB DEVS</strong><br/>
+  <strong>🩸 KANAKI MD 🖤 | BY SYSTEM× IBLIS 3RAB DEVS</strong><br/>
   <em>الذكاء الاصطناعي • تحميل الفيديوهات • الألعاب • البحث • الصور • وإدارة المجموعات</em>
 </p>
 
